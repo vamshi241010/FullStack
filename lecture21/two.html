@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color: beige;
+            padding: 2px;
+            margin: 2px;
+            border: 2px solid black;
+            display: flex;
+            flex-direction: row;
+            width: 400px;
+        }
+        #boxleft{
+            /* height: 200px;
+            width: 200px; */
+            width: 47%;
+            background-color: aquamarine;
+            padding: 2px;
+            margin: 2px;
+            border: 2px solid rgb(0, 0, 255);
+            display: flex;
+            flex-direction: column;
+        }
+        #boxright{
+            background-color: yellow;
+            border: 1px solid brown;
+            /* display: flex; */
+             padding: 2px;
+            margin: 2px;
+            width: 47%;
+        }
+        /* @media(min-width:640px){
+            #boxright{
+                flex-direction: column;
+            }
+        }
+        @media(max-width:640px){
+             #boxright{
+                flex-direction: row;
+            }
+        } */
+         @media(max-width:640px){
+            .container{
+                flex-direction: column;
+            }
+         }
+        p{
+            border: 2px solid red;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="boxleft">
+            <p>TEXT1</p>
+            <p>TEXT2</p>
+        </div>
+        <div id="boxright">
+            <img src="./133906810010931219.jpg" alt="mountains" width="180px">
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100vw;
+            height: 100vh;
+            background-color: beige;
+            border: 5px solid black;
+        }
+        .box1{
+            width: 350px;
+            height: 80px;
+            background-color: blue;
+            border: 3px solid yellow;
+            position: relative;
+            border-radius: 10px;
+            margin: 10px;
+            padding: 10px;
+            /* animation-name: rightMovement;
+            animation-duration: 5s;
+            animation-iteration-count: 2;
+            animation-delay: 2s;
+           
+            animation-timing-function: linear;
+            animation-direction:alternate;
+            animation-fill-mode:both ; */
+            animation: 5s linear 1s infinite alternate both running rightMovement;
+            /* animation: 3s ease-in 1s infinite reverse both rightMovement ; */
+            animation-play-state: running;
+        }
+        .box2{
+             width: 350px;
+            height: 80px;
+            background-color: rgb(255, 0, 0);
+            border: 3px solid rgb(0, 255, 51);
+            position: relative;
+            border-radius: 10px;
+            margin: 10px;
+            padding: 10px;
+            animation: 5s linear 1s infinite alternate-reverse both running leftMovement;
+        }
+        .circle{
+             width: 50px;
+            height: 50px;
+            background-color: rgb(255, 0, 0);
+            border: 3px solid rgb(0, 255, 51);
+            position: relative;
+            border-radius:500px;
+            margin: 10px;
+            padding: 10px;
+             
+            left: 700px;
+            top: 160px;
+             animation: 10s ease-in 0s infinite alternate none running circleMovement;
+        }
+         @keyframes circleMovement{
+           0%{
+            top: 1%;
+            left: 5%;
+           }
+           30%{
+            top:1%;
+            left: 90%;
+           }
+           60%{
+            top:55% ;
+            left:10%;
+           }
+           100%{
+            top: 55%;
+            left: 90%;
+           }
+        }
+        @keyframes rightMovement{
+            from{
+                top:0px;
+                left:0px;
+            }
+            to{
+                top:0px;
+                left:1150px;
+            }
+        }
+        @keyframes leftMovement{
+            from{
+                top:540px;
+                left:0px;
+            }
+            to{
+                top:540px;
+                left:1150px;
+            }
+        }
+    </style>
+</head>
+<body>
+     
+
+    <div class="container">
+        <div class="box1">
+
+        </div>
+        <div class="box2">
+
+        </div>
+        <div class="circle">
+
+        </div>
+    </div>
+</body>
+</html>

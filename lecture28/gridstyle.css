@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}body{
+    height: 100%;
+    width: 100%;
+}
+.container{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(112, 105, 105);
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(4,1fr);
+    gap: 0.4rem;
+    padding: 4rem;
+    border: 2px solid white;
+    justify-items:stretch;
+}
+.item{
+    /* height: 100px;
+    width: 100px; */
+    background-color: rgb(52, 224, 72);
+    border: 5px solid rgb(206, 188, 188);
+    /* justify-self:center;
+    align-self:center; */
+    /* place-self:center;
+    justify-items: center; */
+}
